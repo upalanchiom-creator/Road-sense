@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoadSense - Database</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header>
+    <h2>Road<span>Sense</span></h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="analysis.html">Analysis</a>
+        <a href="database.html">Database</a>
+        <a href="about.html">Team</a>
+    </nav>
+</header>
+
+<section class="container">
+    <h1>Road Accident Database</h1>
+    <p>Sample accident records stored in our database.</p>
+</section>
+
+<section class="container">
+    <h2>Accident Records</h2>
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search by location..."
+        onkeyup="searchRecords()"
+    >
+
+    <br><br>
+
+    <table id="accidentTable">
+        <thead>
+            <tr>
+                <th>Accident ID</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Location</th>
+                <th>Weather</th>
+                <th>Severity</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>ACC0001</td>
+                <td>2025-01-03</td>
+                <td>06:12</td>
+                <td>Central Junction</td>
+                <td>Clear</td>
+                <td>Minor</td>
+            </tr>
+
+            <tr>
+                <td>ACC0002</td>
+                <td>2025-01-04</td>
+                <td>18:40</td>
+                <td>Highway Bypass</td>
+                <td>Rainy</td>
+                <td>Fatal</td>
+            </tr>
+
+            <tr>
+                <td>ACC0003</td>
+                <td>2025-02-11</td>
+                <td>08:15</td>
+                <td>Bus Stand Circle</td>
+                <td>Foggy</td>
+                <td>Serious</td>
+            </tr>
+
+            <tr>
+                <td>ACC0004</td>
+                <td>2025-02-15</td>
+                <td>16:35</td>
+                <td>Market Road</td>
+                <td>Clear</td>
+                <td>Minor</td>
+            </tr>
+
+            <tr>
+                <td>ACC0005</td>
+                <td>2025-03-02</td>
+                <td>19:05</td>
+                <td>Residential Zone</td>
+                <td>Rainy</td>
+                <td>Fatal</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<footer>
+    <p>RoadSense - Database Management</p>
+</footer>
+
+<script>
+function searchRecords() {
+    let input = document.getElementById("search");
+    let filter = input.value.toLowerCase();
+
+    let table = document.getElementById("accidentTable");
+    let rows = table.getElementsByTagName("tr");
+
+    for (let i = 1; i < rows.length; i++) {
+        let location = rows[i].getElementsByTagName("td")[3];
+
+        if (location) {
+            let value = location.textContent.toLowerCase();
+
+            rows[i].style.display =
+                value.includes(filter) ? "" : "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>

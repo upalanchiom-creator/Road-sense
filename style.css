@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #101827;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #1d2939;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: white;
+}
+
+header h2 span {
+    color: #ffb020;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #ffb020;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #ffb020;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(120deg, #1d2939, #263b50);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #ffb020;
+    color: #101827;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 40px 8%;
+}
+
+.container h2 {
+    color: #ffb020;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #1d2939;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #344054;
+}
+
+.card h3 {
+    color: #ffb020;
+    font-size: 30px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+footer {
+    text-align: center;
+    background-color: #1d2939;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Light theme */
+
+.light {
+    background-color: #f4f6f9;
+    color: #17202c;
+}
+
+.light header,
+.light .card,
+.light footer {
+    background-color: #ffffff;
+    color: #17202c;
+}
+
+.light nav a {
+    color: #17202c;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}

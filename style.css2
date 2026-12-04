@@ -1,0 +1,36 @@
+.bar {
+    width: 100%;
+    height: 15px;
+    background-color: #344054;
+    border-radius: 10px;
+    margin: 10px 0 20px;
+}
+
+.bar div {
+    height: 100%;
+    background-color: #ffb020;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #344054;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1d2939;
+    color: #ffb020;
+}
+
+input {
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+}
